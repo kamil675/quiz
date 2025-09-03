@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz</title>
+    <link rel="stylesheet" href="Css5.css" />
+  </head>
+  <body>
+    <div class="container">
+      <img
+        style="
+          width: 100px;
+          height: 100px;
+          border-radius: 50%;
+          padding: 20px;
+          margin-bottom: 5px;
+        "
+        src="kamil1logo.jpeg"
+      />
+      <h1 style="padding: 5px; background-color: black; border-radius: 10px">
+        quiz App
+      </h1>
+      <div id="quiz-container">
+        <div id="question-container" class="hidden">
+          <h2 id="question-text"></h2>
+          <ul id="choices-list"></ul>
+          <button id="next-btn">next question</button>
+        </div>
+        <div id="result-container" class="hidden">
+          <h2>your score:</h2>
+          <p id="score"></p>
+          <button id="restart-btn">restart quiz</button>
+        </div>
+        <button id="start-btn">start quiz</button>
+      </div>
+    </div>
+    <script src="Javascrpt5.js"></script>
+  </body>
+</html>

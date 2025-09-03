@@ -1,0 +1,56 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.container {
+  background-color: rgb(76, 74, 74);
+  border-radius: 50px;
+  padding: 100px;
+  text-align: center;
+}
+h1 {
+  margin-bottom: 10px;
+}
+#question-text {
+  margin-bottom: 10px;
+  color: rgb(233, 236, 13);
+}
+ul {
+  list-style-type: none;
+}
+li {
+  background-color: rgb(138, 138, 225);
+  margin-bottom: 5px;
+  border-radius: 5px;
+  color: rgb(240, 241, 191);
+}
+li:hover {
+  background-color: blue;
+}
+
+.hidden {
+  display: none;
+}
+button {
+  padding: 10px;
+  margin-top: 5px;
+  border: none;
+  background-color: rgb(224, 70, 201);
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  font-weight: 100;
+  font-size: large;
+}
+button:hover {
+  background-color: rgb(160, 7, 116);
+}
